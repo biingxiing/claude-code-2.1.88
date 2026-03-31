@@ -1,0 +1,17 @@
+{
+  "recoveredAt": "2026-03-31T08:35:42.619Z",
+  "mapPath": "/usr/local/lib/node_modules/@anthropic-ai/claude-code/cli.js.map",
+  "outputDir": "/Users/bill/Documents/code/claude_code_map/recovered/claude-code-2.1.88",
+  "totalSources": 4756,
+  "writtenFiles": 4756,
+  "skippedNullContent": 0,
+  "skippedInvalidPath": 0,
+  "categories": {
+    "src": 1902,
+    "node_modules": 2850,
+    "vendor": 4,
+    "other": 0
+  },
+  "file": null,
+  "version": 3
+}

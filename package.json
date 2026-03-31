@@ -1,0 +1,15 @@
+{
+  "name": "claude-code-2.1.88-recovered",
+  "version": "2.1.88-recovered.0",
+  "private": true,
+  "type": "module",
+  "description": "Local launcher for the sourcemap-recovered Claude Code 2.1.88 workspace",
+  "bin": {
+    "claude-recovered": "./bin/claude-recovered.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/claude-recovered.mjs",
+    "version": "node ./bin/claude-recovered.mjs --version",
+    "help": "node ./bin/claude-recovered.mjs --help"
+  }
+}
